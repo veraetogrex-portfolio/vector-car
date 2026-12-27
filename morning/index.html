@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VECTOR CAR · Ready by 8:10</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="fit"><div id="app" data-mode="ice">
+  <div id="scene"><canvas id="cv" width="1440" height="1373"></canvas></div>
+  <svg id="blades" viewBox="0 0 1440 1373" aria-hidden="true"><g id="b1"><path class="arm" d="M0 0L470 -9"/><path class="rub" d="M150 -5L798 -5"/><path class="top" d="M165 -13Q480 -24 785 -11"/></g><g id="b2"><path class="arm" d="M0 0L470 -9"/><path class="rub" d="M150 -5L798 -5"/><path class="top" d="M165 -13Q480 -24 785 -11"/></g></svg>
+  <svg id="dash" viewBox="0 0 1440 1373" aria-hidden="true"><defs><linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A212B"/><stop offset=".12" stop-color="#0E131A"/><stop offset="1" stop-color="#06080C"/></linearGradient></defs><path d="M0 1022Q720 946 1440 1022V1373H0Z" fill="url(#dg)"/><path id="edge" d="M0 1022Q720 946 1440 1022"/></svg>
+  <header><b class="logo">V</b><h1>Car ready by 8:10</h1><span class="t2">Outside −14°</span></header>
+  <section id="big" aria-live="polite"><p id="lab"></p><strong id="num"></strong></section>
+
+  <button id="heat" role="slider" aria-label="Defrost line" aria-valuemin="0" aria-valuemax="100"><svg viewBox="0 0 24 24"><path d="M6 20c-2.500-3 2.500-5 0-9s2-5 .5-7M12 20c-2.500-3 2.500-5 0-9s2-5 .5-7M18 20c-2.500-3 2.500-5 0-9s2-5 .5-7"/></svg><i></i></button>
+  <button id="grip" role="slider" aria-label="Wiper" aria-valuemin="0" aria-valuemax="100"></button>
+
+  <section id="stats">
+    <div class="row" id="r-info"><div><span>Cabin</span><b id="s-cabin"></b></div><div><span>Battery</span><b id="s-bat"></b></div><div><span>You leave in</span><b id="s-left"></b></div></div>
+    <div class="row" id="r-temp"><svg viewBox="0 0 1336 110"><defs><linearGradient id="tg"><stop offset="0" stop-color="#6FB4FF"/><stop offset=".45" stop-color="#C9D3DE"/><stop offset=".8" stop-color="#FFB066"/><stop offset="1" stop-color="#FF7A3C"/></linearGradient></defs><path class="tr" d="M60 74Q668 18 1276 74"/><path id="tfill" d="M60 74Q668 18 1276 74"/></svg><button id="knob" role="slider" aria-label="Cabin temperature" aria-valuemin="-14" aria-valuemax="28"></button></div>
+    <div class="row" id="r-go"><div><span>Tomorrow</span><b>−14° again</b></div><button id="again">Set for tomorrow</button></div>
+  </section>
+  <nav id="keys">
+    <button data-mode="ice"><i><svg viewBox="0 0 24 24"><path d="M4 17c1-6 15-6 16 0M8 14c-1.500-2 1.500-3 0-5s1-3 .5-4M12 13c-1.500-2 1.500-3 0-5s1-3 .5-4M16 14c-1.500-2 1.500-3 0-5s1-3 .5-4"/></svg></i><span>Defrost</span></button>
+    <button data-mode="wipe"><i><svg viewBox="0 0 24 24"><path d="M3 11C7 5.500 17 5.500 21 11M12 19 6.500 9M12 19h.1"/></svg></i><span>Wipers</span></button>
+    <button data-mode="temp"><i><svg viewBox="0 0 24 24"><path d="M10 14.500V5a2 2 0 1 1 4 0v9.500a4 4 0 1 1-4 0ZM12 9v8"/></svg></i><span>Heat</span></button>
+    <button data-mode="go"><i><svg viewBox="0 0 24 24"><path d="M12 4v7M7.500 6.800a7 7 0 1 0 9 0"/></svg></i><span>Start</span></button></nav>
+</div></main><script src="scene.js"></script><script src="script.js"></script></body></html>
